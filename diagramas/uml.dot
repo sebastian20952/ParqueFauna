@@ -1,0 +1,13 @@
+digraph ParqueFauna {
+  rankdir=TB; node [shape=box, style=rounded, fontname="Arial", fontsize=10];
+  Animal [shape=box, style="rounded,bold"];
+  Mamifero; Ave; Reptil; Pez; Invertebrado;
+  Animal -> {Mamifero Ave Reptil Pez Invertebrado} [arrowhead=empty];
+  Mamifero -> {Delfin Foca Elefante Murcielago Hipopotamo Perro Orca Mono Jaguar Guepardo Koala Nutria Leon} [arrowhead=empty];
+  Ave -> {Pato Aguila Pinguino Ganso Cisne Avestruz Flamenco Pelicano Loro} [arrowhead=empty];
+  Reptil -> {Tortuga Cocodrilo Iguana} [arrowhead=empty];
+  Pez -> Tiburon [arrowhead=empty]; Invertebrado -> Pulpo [arrowhead=empty];
+  {rank=same; Volador; Nadador; Caminante; Trepador; Corredor; Buceador}
+  Volador [shape=component]; Nadador [shape=component]; Caminante [shape=component]; Trepador [shape=component]; Corredor [shape=component]; Buceador [shape=component];
+  ParqueFauna [shape=box, style="rounded,bold"];
+}

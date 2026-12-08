@@ -1,0 +1,28 @@
+﻿Animal,Capacidades
+Pato,Volador; Nadador; Caminante
+Aguila,Volador
+Pinguino,Nadador; Caminante
+Tortuga,Nadador; Caminante
+Delfin,Nadador; Buceador
+Ganso,Volador; Nadador; Caminante
+Cisne,Volador; Nadador; Caminante
+Foca,Nadador; Buceador; Caminante
+Elefante,Caminante
+Murcielago,Volador; Caminante
+Avestruz,Caminante; Corredor
+Tiburon,Nadador; Buceador
+Cocodrilo,Nadador; Caminante
+Hipopotamo,Nadador; Caminante
+Flamenco,Volador; Nadador; Caminante
+Perro,Caminante; Corredor
+Orca,Nadador; Buceador
+Pelicano,Volador; Nadador; Caminante
+Mono,Trepador; Caminante
+Jaguar,Trepador; Caminante; Corredor; Nadador
+Guepardo,Caminante; Corredor
+Koala,Trepador; Caminante
+Nutria,Nadador; Buceador; Caminante
+Pulpo,Nadador; Buceador
+Leon,Caminante; Corredor
+Loro,Volador; Caminante
+Iguana,Caminante; Trepador
